@@ -1,2 +1,5 @@
-# Students-management
-Student collaborartor System
+username
+password
+gmail
+number
+
