@@ -1,2 +1,3 @@
-# Students-management
-Student collaborartor System
+g mail
+password
+OTP
